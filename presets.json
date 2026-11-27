@@ -1,0 +1,182 @@
+{
+  "rainbow wave": {
+    "type": "hardware",
+    "mode": "wave",
+    "colors": "rainbow"
+  },
+  "rainbow wave (reverse)": {
+    "type": "hardware",
+    "mode": "wave",
+    "colors": "rainbow",
+    "direction": 0
+  },
+  "rainbow wheel": {
+    "type": "hardware",
+    "mode": "wheel",
+    "colors": "rainbow"
+  },
+  "dance": {
+    "type": "hardware",
+    "mode": "dance",
+    "colors": "rainbow"
+  },
+  "breathing red-green": {
+    "type": "hardware",
+    "mode": "breathing",
+    "colors": [
+      [
+        255,
+        0,
+        0
+      ],
+      [
+        0,
+        255,
+        0
+      ]
+    ],
+    "speed": 600
+  },
+  "bounce": {
+    "type": "hardware",
+    "mode": "bounce"
+  },
+  "static pink": {
+    "type": "hardware",
+    "mode": "static",
+    "colors": [
+      [
+        255,
+        0,
+        80
+      ]
+    ]
+  },
+  "sweep": {
+    "type": "software",
+    "effect": "sweep",
+    "speed": 0.3,
+    "floor": 0
+  },
+  "ripple": {
+    "type": "software",
+    "effect": "ripple",
+    "speed": 0.3,
+    "floor": 0
+  },
+  "aurora": {
+    "type": "software",
+    "effect": "aurora",
+    "colors": [
+      [
+        255,
+        0,
+        80
+      ],
+      [
+        0,
+        120,
+        255
+      ]
+    ],
+    "speed": 0.15,
+    "floor": 0
+  },
+  "pulse cyan": {
+    "type": "software",
+    "effect": "pulse",
+    "colors": [
+      [
+        0,
+        255,
+        255
+      ]
+    ],
+    "speed": 2.0,
+    "floor": 0
+  },
+  "reactive pink": {
+    "type": "software",
+    "effect": "reactive",
+    "colors": [
+      [
+        255,
+        0,
+        80
+      ]
+    ],
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "radius": 0.22,
+    "decay": 0.7,
+    "fps": 25
+  },
+  "reactive rainbow": {
+    "type": "software",
+    "effect": "reactive",
+    "colors": "rainbow",
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "radius": 0.2,
+    "decay": 0.8,
+    "fps": 25
+  },
+  "shockwave": {
+    "type": "software",
+    "effect": "reactive",
+    "style": "shockwave",
+    "colors": "rainbow",
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "speed": 1.3,
+    "width": 0.3,
+    "life": 1.1,
+    "fps": 30
+  },
+  "big bang": {
+    "type": "software",
+    "effect": "reactive",
+    "style": "bigbang",
+    "colors": "rainbow",
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "speed": 1.2,
+    "width": 0.32,
+    "life": 1.3,
+    "spread": 1.0,
+    "flash": 0.3,
+    "fps": 30
+  },
+  "typing heat": {
+    "type": "software",
+    "effect": "reactive",
+    "style": "heat",
+    "colors": [
+      [
+        255,
+        60,
+        0
+      ]
+    ],
+    "base": [
+      0,
+      0,
+      0
+    ],
+    "radius": 0.25,
+    "decay": 3.0,
+    "fps": 25
+  }
+}

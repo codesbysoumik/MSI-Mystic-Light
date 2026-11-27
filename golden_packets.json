@@ -1,0 +1,205 @@
+{
+  "note": "Golden 64-byte feature reports (hex, zero padded) captured from MSI Center on the MSI Vector 16 HX AI (VID 0x1462 PID 0x1603). 'expected_hex' is the full packet.",
+  "effect_packets": [
+    {
+      "name": "static_red",
+      "source": "capture",
+      "params": {
+        "mode": "static",
+        "speed": 350,
+        "b7": 8,
+        "direction": 1,
+        "colors": [
+          [
+            255,
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_hex": "0202015e01003208010100ff000064ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "wave_right_to_left",
+      "source": "capture",
+      "params": {
+        "mode": "wave",
+        "speed": 200,
+        "b7": 8,
+        "direction": 0,
+        "colors": "rainbow"
+      },
+      "expected_hex": "020204c800003208010000ff000011ffff002100ff003200ffff430000ff53ff00ff64ff00000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "wave_left_to_right",
+      "source": "capture",
+      "params": {
+        "mode": "wave",
+        "speed": 200,
+        "b7": 8,
+        "direction": 1,
+        "colors": "rainbow"
+      },
+      "expected_hex": "020204c800003208010100ff000011ffff002100ff003200ffff430000ff53ff00ff64ff00000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "wheel_clockwise",
+      "source": "capture",
+      "params": {
+        "mode": "wheel",
+        "speed": 200,
+        "b7": 5,
+        "direction": 0,
+        "colors": "rainbow"
+      },
+      "expected_hex": "020206c800003205010000ff000011ffff002100ff003200ffff430000ff53ff00ff64ff00000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "wheel_anticlockwise",
+      "source": "capture",
+      "params": {
+        "mode": "wheel",
+        "speed": 200,
+        "b7": 5,
+        "direction": 1,
+        "colors": "rainbow"
+      },
+      "expected_hex": "020206c800003205010100ff000011ffff002100ff003200ffff430000ff53ff00ff64ff00000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "dance",
+      "source": "capture",
+      "params": {
+        "mode": "dance",
+        "speed": 100,
+        "b7": 8,
+        "direction": 1,
+        "colors": "rainbow"
+      },
+      "expected_hex": "0202056400003208010100ff000011ffff002100ff003200ffff430000ff53ff00ff64ff00000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "breathing_fast_green_red",
+      "source": "capture",
+      "params": {
+        "mode": "breathing",
+        "speed": 400,
+        "b7": 8,
+        "direction": 1,
+        "colors": [
+          [
+            0,
+            255,
+            0
+          ],
+          [
+            255,
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_hex": "020202900100320801010000ff0032ff00006400ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "breathing_medium_green_red",
+      "source": "capture",
+      "params": {
+        "mode": "breathing",
+        "speed": 600,
+        "b7": 8,
+        "direction": 1,
+        "colors": [
+          [
+            0,
+            255,
+            0
+          ],
+          [
+            255,
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_hex": "020202580200320801010000ff0032ff00006400ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "breathing_slow_green_red",
+      "source": "capture",
+      "params": {
+        "mode": "breathing",
+        "speed": 800,
+        "b7": 8,
+        "direction": 1,
+        "colors": [
+          [
+            0,
+            255,
+            0
+          ],
+          [
+            255,
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_hex": "020202200300320801010000ff0032ff00006400ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "bounce",
+      "source": "capture",
+      "params": {
+        "mode": "bounce",
+        "speed": 100,
+        "b7": 2,
+        "direction": 0,
+        "colors": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "expected_hex": "02020764000032020100000000006400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "select_packets": [
+    {
+      "name": "select_all_zones",
+      "source": "capture",
+      "mask": null,
+      "expected_hex": "0201ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "select_zone_0",
+      "source": "capture",
+      "mask": 1,
+      "expected_hex": "02010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "select_zone_11",
+      "source": "capture",
+      "mask": 2048,
+      "expected_hex": "02010008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "select_zones_0_and_23_untested_multibit",
+      "source": "derived",
+      "mask": 8388609,
+      "expected_hex": "02010100800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "save_command_never_send_automatically": {
+    "expected_hex": "02a00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "meaning": "Commits the current live state to the keyboard's non-volatile memory. Confirmed by the user: survives shutdown. Only send from an explicit user action, rate limited."
+  }
+}
